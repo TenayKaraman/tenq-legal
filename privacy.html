@@ -85,6 +85,9 @@
   <tr><td>Arkadaşlara gönderilen can, can isteği ve meydan okumalar (7 gün tutulur)</td><td>Mesajların arkadaşınıza ulaşması</td><td>Diğer oyuncular</td></tr>
   <tr><td>Paylaştığınız seviyeler (başlık ve bölüm düzeni)</td><td>Vitrinde gösterilmesi</td><td>Tüm oyuncular</td></tr>
   <tr><td>Seviyelere verilen beğeni, oynanma, tamamlanma ve şikâyet sayıları</td><td>Vitrin sıralaması ve uygunsuz içeriğin gizlenmesi</td><td>Sayılar: tüm oyuncular</td></tr>
+  <tr><td>Oyuncu şikâyetleri: şikâyet edilen oyuncunun kimliği ve şikâyet sayısı; ayrıca hangi seviye ve oyuncuları şikâyet ettiğinizin kaydı</td><td>Şikâyetlerin incelenmesi, aynı şikâyetin iki kez sayılmaması</td><td>Oyunda gösterilmez; geliştirici inceler</td></tr>
+  <tr><td>Engellediğiniz oyuncuların listesi (cihazınızda ve sunucuda)</td><td>Bu oyuncuların size gösterilmemesi</td><td>Oyunda yalnızca siz</td></tr>
+  <tr><td>IP adresinden tahmin edilen yaklaşık konum (Unity Friends hizmeti işler)</td><td>Arkadaşlık hizmetinin çalışması</td><td>Diğer oyunculara gösterilmez</td></tr>
 </table>
 <p>
   Oyuncu adınızı ve paylaştığınız seviyeleri diğer oyuncular görebilir; oyuncu adına ve
@@ -102,6 +105,7 @@
   <li>IP adresi ve buradan tahmin edilen yaklaşık konum</li>
   <li>Cihaz modeli, işletim sistemi sürümü, dil ayarı</li>
   <li>Reklam etkileşim bilgileri (gösterim, tıklama, izleme süresi)</li>
+  <li>Teşhis ve performans bilgileri ile kilitlenme kayıtları</li>
 </ul>
 <p>
   Bu veriler Google tarafından kendi gizlilik politikası kapsamında işlenir:
@@ -154,7 +158,8 @@
 <p>
   Üye değilseniz oyun ilerlemeniz yalnızca cihazınızda tutulur; uygulamayı silerek tamamen
   kaldırabilirsiniz. Üyeyseniz, uygulamada <strong>Profil &rarr; Hesabı sil</strong> ile hesabınızı
-  ve sunucudaki verilerinizi silebilirsiniz; uygulamaya erişemiyorsanız aşağıdaki adrese yazın. Reklam kimliğinizi cihaz ayarlarından
+  ve sunucudaki verilerinizi silebilirsiniz; uygulamaya erişemiyorsanız aşağıdaki adrese yazın. Adımlar ve silinen veriler:
+  <a href="delete-account.html">Hesap Silme</a>. Reklam kimliğinizi cihaz ayarlarından
   sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz
   (Android: Ayarlar &rarr; Google &rarr; Reklamlar).
 </p>
@@ -165,7 +170,10 @@
 <h2>6. Veri Saklama</h2>
 <p>
   Cihazınızdaki oyun verileri, siz uygulamayı silene kadar cihazınızda kalır. Sunucudaki üyelik
-  verileri, hesabınızı silene kadar tutulur; arkadaşlara gönderilen mesajlar 7 gün sonra silinir.
+  verileri, hesabınızı silene kadar tutulur; arkadaşlara gönderilen mesajların
+  süresi 7 günde dolar ve gönderen oyuna yeniden bağlandığında sunucudan silinir. Hesabınızı
+  sildikten sonra, başka oyunculara ve onların seviyelerine verdiğiniz beğeni, oynama, tamamlama ve şikâyetler yalnızca toplam
+  sayılarda kalır; bu sayılarda işlemi kimin yaptığı yazmaz.
   Google'ın reklam verilerini saklama süreleri kendi politikasına tabidir.
 </p>
 
@@ -238,6 +246,9 @@
   <tr><td>Lives, life requests and dares sent to friends (kept 7 days)</td><td>Delivering them to your friend</td><td>Other players</td></tr>
   <tr><td>Levels you share (title and board layout)</td><td>Showing them in the showcase</td><td>All players</td></tr>
   <tr><td>Like, play, clear and report counts on levels</td><td>Showcase ordering and hiding unsuitable content</td><td>Counts: all players</td></tr>
+  <tr><td>Player reports: the reported player's id and the number of reports, plus a record of which levels and players you reported</td><td>Reviewing reports and counting each one only once</td><td>Not shown in the game; reviewed by the developer</td></tr>
+  <tr><td>The list of players you blocked (on your device and on the server)</td><td>Keeping those players out of your view</td><td>In the game, only you</td></tr>
+  <tr><td>Approximate location inferred from the IP address (processed by the Unity Friends service)</td><td>Running the friends service</td><td>Not shown to other players</td></tr>
 </table>
 <p>
   Other players can see your player name and the levels you share; do not put personal
@@ -256,6 +267,7 @@
   <li>IP address and the approximate location inferred from it</li>
   <li>Device model, OS version, language setting</li>
   <li>Ad interaction data (impressions, clicks, watch time)</li>
+  <li>Diagnostic and performance information and crash logs</li>
 </ul>
 <p>
   Google processes this under its own privacy policy:
@@ -304,7 +316,7 @@
   If you are not a member, your progress is held only on your device and uninstalling the
   app removes it entirely. If you are a member, <strong>Profile &rarr; Delete account</strong> in the
   app deletes your account and its server data; if you cannot reach the app, write to the
-  address below. You can reset your advertising identifier or opt out of
+  address below. Steps and what is deleted: <a href="delete-account.html#english">Delete Your Account</a>. You can reset your advertising identifier or opt out of
   personalised ads in your device settings (Android: Settings &rarr; Google &rarr; Ads).
 </p>
 <p>
@@ -314,7 +326,10 @@
 <h2>6. Retention</h2>
 <p>
   Game data remains on your device until you delete the app. Membership data on the server
-  is kept until you delete your account; messages sent to friends are removed after 7 days. Google's retention of
+  is kept until you delete your account; messages sent to friends expire after 7 days
+  and are removed from the server when the sender next connects. After you delete your
+  account, likes, plays, clears and reports you gave to other players and their levels stay only in the total counts, which
+  do not say who did it. Google's retention of
   advertising data is governed by its own policy.
 </p>
 
